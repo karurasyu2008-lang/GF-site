@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hiiragi00game3.edgeone.dev/sitemap.xml

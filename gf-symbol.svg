@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 512" role="img" aria-labelledby="title desc">
+  <title id="title">GENSHIN×FAMILY</title>
+  <desc id="desc">つながりを表す輪と、読みやすさを整えたGとFのシンボル。</desc>
+  <g transform="translate(150 -18) scale(.82)" fill="none" stroke="#DDBF70" stroke-linecap="round">
+    <path d="M154 130A168 168 0 0 1 356 130" stroke-width="7"/>
+    <path d="M356 382A168 168 0 0 1 148 382" stroke-width="7"/>
+  </g>
+  <g transform="translate(150 -18) scale(.82)" fill="none" stroke="#DDBF70" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter">
+    <path d="M239 156H183L145 194V318L183 356H239V267H194"/>
+    <path d="M282 356V156H366M282 249H344"/>
+  </g>
+  <path d="M176 355H544" stroke="#A88239" stroke-width="2"/>
+  <text x="337" y="411" fill="#F4F0E8" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" letter-spacing="5.5" text-anchor="end">GENSHIN</text>
+  <path d="M354 397L366 409M366 397L354 409" stroke="#DDBF70" stroke-width="3"/>
+  <text x="383" y="411" fill="#F4F0E8" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" letter-spacing="5.5">FAMILY</text>
+</svg>
